@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tayyab 👋
 
-<!--
-**thetechlad/thetechlad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Manager (5+ years) turned builder. I ship AI-powered SaaS products end to end, from discovery and specs to the working app.
 
-Here are some ideas to get you started:
+- 🏢 Founder of **Codersdive**, a software development studio
+- 🎓 MSc Computer Science, University of Bari Aldo Moro (Italy)
+- 🌍 Open to remote PM / technical PM roles in Europe
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building
+- **Suuper**: AI support chat for websites & WhatsApp → [suuper.cc](https://suuper.cc)
+- **NookTravel**: AI trip planner
+- **LandMeAJob**: resume distribution service
+
+### Stack I work with
+TypeScript · React · Next.js · Strapi · Supabase · Vercel · AI APIs
+
+### Contact
+[LinkedIn](https://linkedin.com/in/tayyabirfan) · tayyabirfan7272@gmail.com
