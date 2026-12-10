@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <rect width="1200" height="260" fill="#001B48"/>
+  <rect width="12" height="260" fill="#00C5E2"/>
+  <text x="70" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">Tayyab Irfan</text>
+  <text x="70" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#00C5E2">Product Manager · Founder @ Codersdive · Builder</text>
+  <text x="70" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#9FB3D1">Bari, Italy · Web apps · AI products · Product strategy</text>
+  <polygon points="1040,50 1109,90 1109,170 1040,210 971,170 971,90" fill="none" stroke="#00C5E2" stroke-width="10"/>
+  <polygon points="1040,95 1070,112 1070,148 1040,165 1010,148 1010,112" fill="#00C5E2" opacity="0.35"/>
+</svg>
